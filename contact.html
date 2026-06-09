@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Nexora Digital Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="loader-container" id="loader"><div class="loader"></div></div>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Nexora<span>.</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="portfolio.html" class="nav-link">Portfolio</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+                <div class="menu-toggle" id="menuToggle"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="inner-page-hero">
+        <div class="container">
+            <div class="section-header reveal">
+                <h1 class="hero-title">Initiate <span class="text-gradient">Connection</span></h1>
+                <p class="section-subtitle">Drop us a line to discuss structural integration pipelines, platform designs, or long-term product planning.</p>
+            </div>
+
+            <div class="contact-page-layout reveal">
+                <div class="card basic-card">
+                    <form id="agencyContactForm" novalidate>
+                        <div class="form-group">
+                            <label for="clientName">Full Name</label>
+                            <input type="text" id="clientName" placeholder="Alex Mercer">
+                            <span class="error-msg" id="nameError">Name required (minimum 2 characters).</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientEmail">Email Address</label>
+                            <input type="email" id="clientEmail" placeholder="alex@enterprise.com">
+                            <span class="error-msg" id="emailError">Provide a valid email destination mapping.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientPhone">Phone Number</label>
+                            <input type="tel" id="clientPhone" placeholder="+1 (555) 000-0000">
+                            <span class="error-msg" id="phoneError">Provide a valid 10+ digit numeric structure.</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="clientMessage">Project Vision Details</label>
+                            <textarea id="clientMessage" rows="5" placeholder="Outline your technical requirements, goals, and target timeline..."></textarea>
+                            <span class="error-msg" id="messageError">Please enter a message at least 15 characters long.</span>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top:1rem;">Transmit Safe Secure Data</button>
+                        <div class="success-banner" id="formSuccessBanner">Data payload dispatched successfully. Our team will contact you within 12 hours.</div>
+                    </form>
+                </div>
+
+                <div class="contact-sidebar-info">
+                    <div class="card feature-card" style="margin-bottom: 2rem;">
+                        <h3>Headquarters Hub</h3>
+                        <p><i class="fas fa-map-marker-alt" style="color:var(--primary-color); margin-right:0.5rem;"></i> Annur, Kembanaicken palayam , Coimbatore 641 697 </p>
+                        <p><i class="fas fa-envelope" style="color:var(--primary-color); margin-right:0.5rem;"></i> sivaganesh3211@gmail.com</p>
+                        <p><i class="fas fa-phone-alt" style="color:var(--primary-color); margin-right:0.5rem;"></i> +91 8610443567</p>
+                    </div>
+
+                    <h3 style="margin-bottom:1.5rem;">Frequently Asked Questions</h3>
+                    <div class="faq-wrapper">
+                        <div class="faq-item">
+                            <div class="faq-trigger">What standard turnaround times are guaranteed? <i class="fas fa-chevron-down"></i></div>
+                            <div class="faq-content"><p>Standard enterprise application designs complete layout initialization pipelines within 4 to 8 production sprints smoothly.</p></div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-trigger">Do you support legacy platform migration patterns? <i class="fas fa-chevron-down"></i></div>
+                            <div class="faq-content"><p>Yes, we isolate historical relational tables and extract interface components into high-performance decoupled modern frontends safely.</p></div>
+                        </div>
+                    </div>
+
+                    <div class="map-placeholder-box">
+                        <i class="fas fa-map-marked-alt" style="font-size: 3rem; color: var(--primary-color); margin-bottom: 1rem;"></i>
+                        <p style="font-size: 0.85rem; opacity: 0.7;">Interactive Satellite Navigation Matrix Offline</p>
+                        <span style="font-weight: 700;">40.7128° N, 74.0060° W</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="index.html" class="logo">Nexora<span>.</span></a>
+                <p class="footer-desc">Crafting high-tier, bleeding-edge premium digital products to drive definitive industry market transformations.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="services.html">Web Development</a></li>
+                    <li><a href="services.html">UI/UX Design</a></li>
+                    <li><a href="services.html">Branding Solutions</a></li>
+                    <li><a href="services.html">SEO Infrastructure</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact Info</h3>
+                <ul class="footer-links contact-info-links">
+                    <li><i class="fas fa-envelope"></i> sivaganesh3211@gmail.com</li>
+                    <li><i class="fas fa-phone-alt"></i> +91 8610665640 </li>
+                    <li><i class="fas fa-map-marker-alt"></i> Annur , Kembaniacken Palayam , Coimbatore 641 697 </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nexora Digital Agency. All rights reserved structural patterns.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Nexora Digital Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="loader-container" id="loader"><div class="loader"></div></div>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Nexora<span>.</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+                <div class="menu-toggle" id="menuToggle"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="inner-page-hero">
+        <div class="container">
+            <div class="section-header reveal">
+                <h1 class="hero-title">Selected <span class="text-gradient">Case Architecture</span></h1>
+                <p class="section-subtitle">Explore 12 distinct production instances across engineering, interface layout, and branding structures.</p>
+            </div>
+
+            <div class="filter-wrapper reveal">
+                <button class="filter-btn active" data-filter="all">All Architecture</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+                <button class="filter-btn" data-filter="brand">Branding</button>
+            </div>
+
+            <div class="grid-3 row-gap portfolio-grid-main" id="portfolioGrid" style="margin-top: 3rem;">
+                <div class="portfolio-item data-item reveal" data-category="web" data-title="Aura E-Commerce" data-desc="Complete custom headless e-commerce build for international cosmetic distribution networks, lowering page load overhead to sub-400ms levels.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Web">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>Aura E-Commerce</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="design" data-title="Vortex Fintech App" data-desc="Complete interface flow layouts mapping high-transaction dashboard states safely across native mobile platforms.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=600&q=80" alt="Design">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3>Vortex Fintech App</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="design" data-title="Nova Workspace" data-desc="Clean, fluid micro-interaction workspaces helping cross-functional remote teams collaborate on complex data safely.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80" alt="Design">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3>Nova Workspace</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="brand" data-title="Zenith Rebrand" data-desc="Visual asset transformation updating asset typography matrices across three distinct subsidiary brands.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="Brand">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Zenith Rebrand</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="web" data-title="Helix Web3 Nexus" data-desc="Reactive presentation systems interacting seamlessly with decentralized storage smart contracts securely.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80" alt="Web">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>Helix Web3 Nexus</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="brand" data-title="Apex Identity" data-desc="A premium branding and visual identity system created for a leading venture capital firm.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=600&q=80" alt="Brand">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Apex Identity</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="web" data-title="Solaria Portal" data-desc="Real-time localized solar generation grids dashboard engine rendering responsive SVG graphs natively.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?auto=format&fit=crop&w=600&q=80" alt="Web">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>Solaria Portal</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="design" data-title="Chronos Native" data-desc="Mobile time management and optimization interface designed for wearable smart electronics hardware.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1510519138101-570d1dca3d66?auto=format&fit=crop&w=600&q=80" alt="Design">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3>Chronos Native</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="brand" data-title="Krypton Packaging" data-desc="Premium eco-friendly geometric physical boxes and layout styling manuals for logistics groups.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=600&q=80" alt="Brand">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Krypton Packaging</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="web" data-title="Titan Cloud CRM" data-desc="Multi-tenant enterprise CRM dashboards featuring customized security policy abstraction rules.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80" alt="Web">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>Titan Cloud CRM</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="design" data-title="Iris AI Platform" data-desc="A neural network configuration dashboard visualizer focused on human-in-the-loop debugging workflows.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1618005198143-e5283b519a7f?auto=format&fit=crop&w=600&q=80" alt="Design">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3>Iris AI Platform</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="brand" data-title="Omni Brand Studio" data-desc="A modern multi-channel aesthetic guideline manual for high-end hospitality real estate firms.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=600&q=80" alt="Brand">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Omni Brand Studio</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-box">
+            <button class="modal-close-btn" id="modalClose"><i class="fas fa-times"></i></button>
+            <div class="modal-body-content">
+                <img src="" id="modalImg" alt="Main Project View" style="width:100%; height:320px; object-fit:cover; border-radius:12px; margin-bottom:1.5rem;">
+                <h2 id="modalTitle" class="text-gradient">Project Title</h2>
+                <div id="modalCategory" style="font-size:0.85rem; text-transform:uppercase; color:var(--primary-color); font-weight:700; margin-bottom:1rem;">Category</div>
+                <p id="modalDesc">Detailed contextual background breakdown text goes here implicitly.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="index.html" class="logo">Nexora<span>.</span></a>
+                <p class="footer-desc">Crafting high-tier, bleeding-edge premium digital products to drive definitive industry market transformations.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="services.html">Web Development</a></li>
+                    <li><a href="services.html">UI/UX Design</a></li>
+                    <li><a href="services.html">Branding Solutions</a></li>
+                    <li><a href="services.html">SEO Infrastructure</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact Info</h3>
+                <ul class="footer-links contact-info-links">
+                    <li><i class="fas fa-envelope"></i> hello@nexoradigital.com</li>
+                    <li><i class="fas fa-phone-alt"></i> +1 (555) 234-5678</li>
+                    <li><i class="fas fa-map-marker-alt"></i> One World Trade, Suite 82B, New York, NY</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nexora Digital Agency. All rights reserved structural patterns.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Nexora Digital Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="loader-container" id="loader"><div class="loader"></div></div>
+    <button class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></button>
+
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Nexora<span>.</span></a>
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="portfolio.html" class="nav-link active">Portfolio</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle"><i class="fas fa-moon"></i></button>
+                <div class="menu-toggle" id="menuToggle"><span class="bar"></span><span class="bar"></span><span class="bar"></span></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="inner-page-hero">
+        <div class="container">
+            <div class="section-header reveal">
+                <h1 class="hero-title">Selected <span class="text-gradient">Case Architecture</span></h1>
+                <p class="section-subtitle">Explore 12 distinct production instances across engineering, interface layout, and branding structures.</p>
+            </div>
+
+            <div class="filter-wrapper reveal">
+                <button class="filter-btn active" data-filter="all">All Architecture</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="design">UI/UX Design</button>
+                <button class="filter-btn" data-filter="brand">Branding</button>
+            </div>
+
+            <div class="grid-3 row-gap portfolio-grid-main" id="portfolioGrid" style="margin-top: 3rem;">
+                <div class="portfolio-item data-item reveal" data-category="web" data-title="Aura E-Commerce" data-desc="Complete custom headless e-commerce build for international cosmetic distribution networks, lowering page load overhead to sub-400ms levels.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=80" alt="Web">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>Aura E-Commerce</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="design" data-title="Vortex Fintech App" data-desc="Complete interface flow layouts mapping high-transaction dashboard states safely across native mobile platforms.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=600&q=80" alt="Design">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3>Vortex Fintech App</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="design" data-title="Nova Workspace" data-desc="Clean, fluid micro-interaction workspaces helping cross-functional remote teams collaborate on complex data safely.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=600&q=80" alt="Design">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3>Nova Workspace</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="brand" data-title="Zenith Rebrand" data-desc="Visual asset transformation updating asset typography matrices across three distinct subsidiary brands.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80" alt="Brand">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Zenith Rebrand</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="web" data-title="Helix Web3 Nexus" data-desc="Reactive presentation systems interacting seamlessly with decentralized storage smart contracts securely.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=600&q=80" alt="Web">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>Helix Web3 Nexus</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="brand" data-title="Apex Identity" data-desc="A premium branding and visual identity system created for a leading venture capital firm.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=600&q=80" alt="Brand">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Apex Identity</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="web" data-title="Solaria Portal" data-desc="Real-time localized solar generation grids dashboard engine rendering responsive SVG graphs natively.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?auto=format&fit=crop&w=600&q=80" alt="Web">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>Solaria Portal</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="design" data-title="Chronos Native" data-desc="Mobile time management and optimization interface designed for wearable smart electronics hardware.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1510519138101-570d1dca3d66?auto=format&fit=crop&w=600&q=80" alt="Design">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3>Chronos Native</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="brand" data-title="Krypton Packaging" data-desc="Premium eco-friendly geometric physical boxes and layout styling manuals for logistics groups.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1530587191325-3db32d826c18?auto=format&fit=crop&w=600&q=80" alt="Brand">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Krypton Packaging</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="web" data-title="Titan Cloud CRM" data-desc="Multi-tenant enterprise CRM dashboards featuring customized security policy abstraction rules.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=80" alt="Web">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Web Development</span>
+                            <h3>Titan Cloud CRM</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="design" data-title="Iris AI Platform" data-desc="A neural network configuration dashboard visualizer focused on human-in-the-loop debugging workflows.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1618005198143-e5283b519a7f?auto=format&fit=crop&w=600&q=80" alt="Design">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">UI/UX Design</span>
+                            <h3>Iris AI Platform</h3>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item data-item reveal" data-category="brand" data-title="Omni Brand Studio" data-desc="A modern multi-channel aesthetic guideline manual for high-end hospitality real estate firms.">
+                    <div class="portfolio-img-box">
+                        <img src="https://images.unsplash.com/photo-1600132806370-bf17e65e942f?auto=format&fit=crop&w=600&q=80" alt="Brand">
+                        <div class="portfolio-overlay">
+                            <span class="portfolio-category">Branding</span>
+                            <h3>Omni Brand Studio</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-box">
+            <button class="modal-close-btn" id="modalClose"><i class="fas fa-times"></i></button>
+            <div class="modal-body-content">
+                <img src="" id="modalImg" alt="Main Project View" style="width:100%; height:320px; object-fit:cover; border-radius:12px; margin-bottom:1.5rem;">
+                <h2 id="modalTitle" class="text-gradient">Project Title</h2>
+                <div id="modalCategory" style="font-size:0.85rem; text-transform:uppercase; color:var(--primary-color); font-weight:700; margin-bottom:1rem;">Category</div>
+                <p id="modalDesc">Detailed contextual background breakdown text goes here implicitly.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <a href="index.html" class="logo">Nexora<span>.</span></a>
+                <p class="footer-desc">Crafting high-tier, bleeding-edge premium digital products to drive definitive industry market transformations.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Services</h3>
+                <ul class="footer-links">
+                    <li><a href="services.html">Web Development</a></li>
+                    <li><a href="services.html">UI/UX Design</a></li>
+                    <li><a href="services.html">Branding Solutions</a></li>
+                    <li><a href="services.html">SEO Infrastructure</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Contact Info</h3>
+                <ul class="footer-links contact-info-links">
+                    <li><i class="fas fa-envelope"></i> hello@nexoradigital.com</li>
+                    <li><i class="fas fa-phone-alt"></i> +1 (555) 234-5678</li>
+                    <li><i class="fas fa-map-marker-alt"></i> One World Trade, Suite 82B, New York, NY</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nexora Digital Agency. All rights reserved structural patterns.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
